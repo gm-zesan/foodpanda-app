@@ -12,10 +12,7 @@ This is the Laravel-based Foodpanda Application for Steadfast Courier Ltd's Deve
 ---
 
 
-## 🔐 Admin Panel Access (Demo)
-
-- 📧 Email: gmzesan7767@gmail.com
-- 🔑 Password: 12345678aA
+Login details are not published here. Create an account from the register page.
 
 
 ---
